@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZARAKEM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">ZARAKEM</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="left">
+            <h1>Your Trusted Partner<br>for Business Contracts</h1>
+            <p>
+                At ZARAKEM, we focus on three key aspects:
+                meticulous attention to detail, tailored strategies,
+                and effective execution.
+            </p>
+            <button>Book Now</button>
+        </div>
+
+        <div class="middle">
+            <img src="Image/Business professionals in a meeting.png" alt="Business Meeting">
+        </div>
+
+        <div class="right">
+            <div class="info">
+                <h4>Office Hours</h4>
+                <p>Mon - Fri (9:00 - 18:00)</p>
+            </div>
+
+            <div class="info">
+                <h4>Contact Us</h4>
+                <p>08037464672</p>
+            </div>
+
+            <div class="info">
+                <h4>Email Us</h4>
+                <p>info@zarakem.com</p>
+            </div>
+        </div>
+    </section>
+    <section class="expertise">
+        <h2>Our Key Expertise</h2>
+        <p class="subtitle">
+            We specialize in providing comprehensive solutions in contract management.
+        </p>
+
+        <div class="cards">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="Image/Focused on the task at hand.png" alt="Contract Drafting">
+                <h3>Contract Drafting</h3>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="Image/image2.png" alt="Consultation">
+                <h3>Legal Consultation</h3>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="Image/image3.png" alt="Compliance Assurance">
+                <h3>Compliance Assurance</h3>
+            </div>
+        </div>
+    </section>
+    <div class="footer-bottom">
+        <p>© 2026 ZARAKEM. All rights reserved.</p>
+    </div>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Georgia", serif;
+        }
+
+        body {
+            background-color: #3b4453;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .footer {
+            background-color: #2f3642;
+            color: #fff;
+            padding-top: 100px;
+            font-family: Georgia, serif;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 0 60px 40px;
+            gap: 40px;
+        }
+
+        .footer-col {
+            max-width: 300px;
+        }
+
+        .footer-col h3 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #d39a4a;
+        }
+
+        .footer-col p {
+            font-size: 14px;
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-col ul li a:hover {
+            color: #d39a4a;
+        }
+
+        /* Bottom */
+        .footer-bottom {
+            border-top: 1px solid #444;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+        }
+
+        .logo {
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #ddd;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 0.6fr;
+            gap: 40px;
+            padding: 60px;
+            align-items: center;
+        }
+
+        /* Left Content */
+        .left h1 {
+            font-size: 40px;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .left p {
+            font-size: 16px;
+            color: #c9ced6;
+            margin-bottom: 30px;
+            max-width: 400px;
+        }
+
+        .left button {
+            background-color: #d39a4a;
+            border: none;
+            padding: 12px 25px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .left button:hover {
+            opacity: 0.9;
+        }
+
+        /* Middle Image */
+        .middle img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        /* Right Info */
+        .right {
+            color: #d39a4a;
+        }
+
+        .info {
+            margin-bottom: 25px;
+        }
+
+        .info h4 {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .info p {
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .expertise {
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 60px 40px;
+            font-family: Georgia, serif;
+        }
+
+        .expertise h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #2c2c2c;
+        }
+
+        .subtitle {
+            color: #b08a5a;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+        /* Cards Layout */
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+
+        .card {
+            background: #fff;
+            padding: 15px;
+            width: 300px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #333;
+        }
+
+        /* --- Media Query for Phones --- */
+        @media screen and (max-width: 768px) {
+
+
+            header {
+                flex-direction: column;
+                padding: 15px;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 15px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+
+            .hero {
+                flex-direction: column;
+                /* Stacks the 3 parts vertically */
+                padding: 20px;
+                text-align: center;
+            }
+
+            .hero .left,
+            .hero .middle,
+            .hero .right {
+                width: 100%;
+                /* Makes each section take full width */
+                margin-bottom: 30px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+                /* Smaller text for smaller screens */
+            }
+
+            .hero .middle img {
+                width: 100%;
+                /* Ensures the image doesn't overflow */
+                height: auto;
+            }
+
+            /* 3. Stack the Info Boxes (Office Hours, etc.) */
+            .hero .right {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            /* 4. Stack the Expertise Cards */
+            .expertise .cards {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .card {
+                width: 90%;
+                /* Cards take up most of the phone width */
+            }
+
+            /* 5. Map and Form (From your previous photos) */
+            .map-section iframe {
+                height: 200px;
+            }
+
+            .form-section {
+                width: 95%;
+                padding: 20px;
+            }
+        }
+    </style>
+</body>
+
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - ZARAKEM</title>
+</head>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Services - ZARAKEM</title>
+    <link rel="stylesheet" href="services.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">ZARAKEM</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="about.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Our Services</h1>
+        <p>Comprehensive legal solutions tailored for your business</p>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+
+        <div class="service">
+            <img src="Image/Focused on the task at hand.png" alt="q">
+            <div class="service-text">
+                <h2>Contract Drafting</h2>
+                <p>
+                    We provide professional contract drafting services to ensure your
+                    agreements are clear, enforceable, and aligned with your business goals.
+                </p>
+            </div>
+        </div>
+
+        <div class="service reverse">
+            <img src="Image/image2.png" alt="">
+            <div class="service-text">
+                <h2>Legal Consultation</h2>
+                <p>
+                    Our expert consultation services help you navigate complex legal issues
+                    and make informed decisions with confidence.
+                </p>
+            </div>
+        </div>
+
+        <div class="service">
+            <img src="Image/image3.png" alt="f">
+            <div class="service-text">
+                <h2>Compliance Assurance</h2>
+                <p>
+                    We ensure your business adheres to all relevant laws and regulations,
+                    reducing risks and improving operational efficiency.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 ZARAKEM. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
+
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Georgia, serif;
+    }
+
+    body {
+        background: #f5f5f5;
+    }
+
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 60px;
+        background: #3b4453;
+        color: white;
+    }
+
+    .navbar a {
+        color: #ddd;
+        margin-left: 20px;
+        text-decoration: none;
+    }
+
+    .navbar a.active {
+        border-bottom: 2px solid #d39a4a;
+    }
+
+    .footer {
+        background-color: #2f3642;
+        color: #ddd;
+        text-align: center;
+        padding: 2rem;
+        margin-top: 4rem;
+        width: 100%;
+    }
+
+    /* Header */
+    .page-header {
+        text-align: center;
+        padding: 60px 20px;
+        background: white;
+    }
+
+    .page-header h1 {
+        font-size: 36px;
+    }
+
+    .page-header p {
+        color: #b08a5a;
+        margin-top: 10px;
+    }
+
+
+    /* Services */
+    .services {
+        padding: 60px;
+    }
+
+    .service {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        margin-bottom: 60px;
+    }
+
+    .service.reverse {
+        flex-direction: row-reverse;
+    }
+
+
+    .service img {
+        width: 50%;
+        border-radius: 5px;
+    }
+
+    .service-text {
+        width: 50%;
+    }
+
+    .service-text h2 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .service-text p {
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* --- Media Query for Services Page --- */
+    @media screen and (max-width: 768px) {
+
+        /* 1. Header & Nav */
+        .navbar {
+            flex-direction: column;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .navbar nav {
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        /* 2. Page Header */
+        .page-header {
+            padding: 40px 20px;
+        }
+
+        .page-header h1 {
+            font-size: 2rem;
+        }
+
+        /* 3. The Services Stack */
+        .services {
+            padding: 20px;
+        }
+
+        .service {
+            flex-direction: column !important;
+            /* Forces image above text */
+            text-align: center;
+            margin-bottom: 50px;
+            /* Spacing between service blocks */
+        }
+
+        /* This fixes the "reverse" class so it doesn't look weird on mobile */
+        .service.reverse {
+            flex-direction: column !important;
+        }
+
+        .service img {
+            width: 100%;
+            max-width: 400px;
+            /* Prevents image from getting too huge */
+            height: auto;
+            margin: 0 auto 20px auto;
+            border-radius: 10px;
+        }
+
+        .service-text {
+            padding: 0 10px;
+        }
+
+        .footer {
+            background-color: #2f3642;
+            color: #fff;
+            padding-top: 100px;
+            font-family: Georgia, serif;
+        }
+
+        .service-text h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+    }
+</style>
+
+</body>
+
+</html>
